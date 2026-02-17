@@ -1,0 +1,215 @@
+[
+  {
+    "id": "sun",
+    "name": "Sun",
+    "type": "star",
+    "description": "The Sun is the star at the center of the Solar System. It is a nearly perfect sphere of hot plasma, with internal convective motion that generates a magnetic field. Mass: 1.989 × 10^30 kg. Temperature: 5,778 K.",
+    "rightAscension": 0,
+    "declination": 0,
+    "magnitude": -26.74,
+    "metadata": {
+      "mass": "1.989 × 10^30 kg",
+      "radius": "696,340 km",
+      "temperature": "5,778 K",
+      "age": "4.6 billion years"
+    }
+  },
+  {
+    "id": "moon",
+    "name": "Moon",
+    "type": "moon",
+    "description": "The Moon is Earth's only natural satellite. It is the fifth largest satellite in the Solar System. Mass: 7.342 × 10^22 kg. Distance from Earth: 384,400 km.",
+    "rightAscension": 0,
+    "declination": 0,
+    "magnitude": -12.74,
+    "metadata": {
+      "mass": "7.342 × 10^22 kg",
+      "radius": "1,737.4 km",
+      "orbitalPeriod": "27.3 days",
+      "distanceFromEarth": "384,400 km"
+    }
+  },
+  {
+    "id": "mercury",
+    "name": "Mercury",
+    "type": "planet",
+    "description": "Mercury is the smallest and innermost planet in the Solar System. Its orbit around the Sun takes 87.97 Earth days. Mass: 3.285 × 10^23 kg.",
+    "rightAscension": 45.0,
+    "declination": 5.0,
+    "magnitude": -0.42,
+    "metadata": {
+      "mass": "3.285 × 10^23 kg",
+      "radius": "2,439.7 km",
+      "orbitalPeriod": "88 days",
+      "distanceFromSun": "57.9 million km"
+    }
+  },
+  {
+    "id": "venus",
+    "name": "Venus",
+    "type": "planet",
+    "description": "Venus is the second planet from the Sun. It is named after the Roman goddess of love and beauty. Mass: 4.867 × 10^24 kg. It's the hottest planet in our solar system.",
+    "rightAscension": 90.0,
+    "declination": 10.0,
+    "magnitude": -4.6,
+    "metadata": {
+      "mass": "4.867 × 10^24 kg",
+      "radius": "6,051.8 km",
+      "orbitalPeriod": "225 days",
+      "surfaceTemperature": "464°C"
+    }
+  },
+  {
+    "id": "mars",
+    "name": "Mars",
+    "type": "planet",
+    "description": "Mars is the fourth planet from the Sun and the second-smallest planet. Often called the 'Red Planet' due to iron oxide on its surface. Mass: 6.39 × 10^23 kg.",
+    "rightAscension": 135.0,
+    "declination": 15.0,
+    "magnitude": -2.94,
+    "metadata": {
+      "mass": "6.39 × 10^23 kg",
+      "radius": "3,389.5 km",
+      "orbitalPeriod": "687 days",
+      "moons": "2 (Phobos and Deimos)"
+    }
+  },
+  {
+    "id": "jupiter",
+    "name": "Jupiter",
+    "type": "planet",
+    "description": "Jupiter is the fifth planet from the Sun and the largest in the Solar System. It is a gas giant with a mass more than two and a half times that of all the other planets combined. Mass: 1.898 × 10^27 kg.",
+    "rightAscension": 180.0,
+    "declination": 20.0,
+    "magnitude": -2.94,
+    "metadata": {
+      "mass": "1.898 × 10^27 kg",
+      "radius": "69,911 km",
+      "orbitalPeriod": "12 years",
+      "moons": "79 known moons"
+    }
+  },
+  {
+    "id": "saturn",
+    "name": "Saturn",
+    "type": "planet",
+    "description": "Saturn is the sixth planet from the Sun and the second-largest. It is a gas giant with an average radius about nine times that of Earth. Famous for its prominent ring system. Mass: 5.683 × 10^26 kg.",
+    "rightAscension": 225.0,
+    "declination": 25.0,
+    "magnitude": 0.46,
+    "metadata": {
+      "mass": "5.683 × 10^26 kg",
+      "radius": "58,232 km",
+      "orbitalPeriod": "29 years",
+      "rings": "Prominent ring system"
+    }
+  },
+  {
+    "id": "uranus",
+    "name": "Uranus",
+    "type": "planet",
+    "description": "Uranus is the seventh planet from the Sun. It has the third-largest planetary radius and fourth-largest planetary mass. Mass: 8.681 × 10^25 kg. Rotates on its side.",
+    "rightAscension": 270.0,
+    "declination": 30.0,
+    "magnitude": 5.68,
+    "metadata": {
+      "mass": "8.681 × 10^25 kg",
+      "radius": "25,362 km",
+      "orbitalPeriod": "84 years",
+      "axialTilt": "97.77°"
+    }
+  },
+  {
+    "id": "neptune",
+    "name": "Neptune",
+    "type": "planet",
+    "description": "Neptune is the eighth and farthest known planet from the Sun. It is the fourth-largest planet by diameter and the third-most-massive. Mass: 1.024 × 10^26 kg.",
+    "rightAscension": 315.0,
+    "declination": 35.0,
+    "magnitude": 7.78,
+    "metadata": {
+      "mass": "1.024 × 10^26 kg",
+      "radius": "24,622 km",
+      "orbitalPeriod": "165 years",
+      "windSpeed": "Up to 2,100 km/h"
+    }
+  },
+  {
+    "id": "sirius",
+    "name": "Sirius",
+    "type": "star",
+    "description": "Sirius, also known as the Dog Star, is the brightest star in the night sky. Located in the constellation Canis Major.",
+    "rightAscension": 101.287,
+    "declination": -16.716,
+    "magnitude": -1.46,
+    "metadata": {
+      "distance": "8.6 light years",
+      "spectralType": "A1V"
+    }
+  },
+  {
+    "id": "betelgeuse",
+    "name": "Betelgeuse",
+    "type": "star",
+    "description": "Betelgeuse is a red supergiant star in the constellation Orion. It is one of the largest stars visible to the naked eye.",
+    "rightAscension": 88.793,
+    "declination": 7.407,
+    "magnitude": 0.42,
+    "metadata": {
+      "distance": "642 light years",
+      "spectralType": "M1-2"
+    }
+  },
+  {
+    "id": "rigel",
+    "name": "Rigel",
+    "type": "star",
+    "description": "Rigel is a blue supergiant star in the constellation Orion. It is the brightest star in Orion and the seventh brightest in the night sky.",
+    "rightAscension": 78.634,
+    "declination": -8.202,
+    "magnitude": 0.13,
+    "metadata": {
+      "distance": "860 light years",
+      "spectralType": "B8"
+    }
+  },
+  {
+    "id": "vega",
+    "name": "Vega",
+    "type": "star",
+    "description": "Vega is the brightest star in the constellation Lyra and the fifth brightest star in the night sky.",
+    "rightAscension": 279.234,
+    "declination": 38.783,
+    "magnitude": 0.03,
+    "metadata": {
+      "distance": "25 light years",
+      "spectralType": "A0V"
+    }
+  },
+  {
+    "id": "polaris",
+    "name": "Polaris",
+    "type": "star",
+    "description": "Polaris, the North Star, is the brightest star in the constellation Ursa Minor. It is very close to the north celestial pole.",
+    "rightAscension": 37.954,
+    "declination": 89.264,
+    "magnitude": 1.98,
+    "metadata": {
+      "distance": "433 light years",
+      "spectralType": "F7"
+    }
+  },
+  {
+    "id": "aldebaran",
+    "name": "Aldebaran",
+    "type": "star",
+    "description": "Aldebaran is an orange giant star in the constellation Taurus. It is the brightest star in Taurus and one of the brightest in the night sky.",
+    "rightAscension": 68.980,
+    "declination": 16.509,
+    "magnitude": 0.85,
+    "metadata": {
+      "distance": "65 light years",
+      "spectralType": "K5III"
+    }
+  }
+]

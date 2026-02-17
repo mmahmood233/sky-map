@@ -1,0 +1,35 @@
+[
+  {
+    "id": "orion",
+    "name": "Orion",
+    "description": "Orion is one of the most recognizable constellations in the night sky. Named after a hunter in Greek mythology, it contains two of the brightest stars: Betelgeuse and Rigel.",
+    "starIds": ["betelgeuse", "rigel"],
+    "lines": [
+      {
+        "from": "betelgeuse",
+        "to": "rigel"
+      }
+    ]
+  },
+  {
+    "id": "ursa_major",
+    "name": "Ursa Major",
+    "description": "Ursa Major, also known as the Great Bear, is a constellation in the northern sky. Its most recognizable feature is the Big Dipper asterism.",
+    "starIds": ["polaris"],
+    "lines": []
+  },
+  {
+    "id": "lyra",
+    "name": "Lyra",
+    "description": "Lyra is a small constellation representing the lyre of Orpheus in Greek mythology. Its brightest star is Vega, one of the brightest stars in the night sky.",
+    "starIds": ["vega"],
+    "lines": []
+  },
+  {
+    "id": "taurus",
+    "name": "Taurus",
+    "description": "Taurus is one of the constellations of the zodiac. It is a large and prominent constellation in the northern hemisphere's winter sky. Its brightest star is Aldebaran.",
+    "starIds": ["aldebaran"],
+    "lines": []
+  }
+]
